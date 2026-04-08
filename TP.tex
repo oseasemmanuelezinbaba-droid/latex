@@ -1,0 +1,119 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{array}
+\usepackage{titlesec}
+
+\geometry{top=1.5cm, bottom=2cm, left=2cm, right=2cm}
+
+\definecolor{vert}{RGB}{0,130,62}
+\definecolor{jaune}{RGB}{252,209,22}
+\definecolor{rouge}{RGB}{226,26,26}
+\definecolor{bleu}{RGB}{0,0,180}
+
+% Compteur pour alterner les couleurs des lignes
+\newcounter{seccol}
+\setcounter{seccol}{0}
+
+% Section I -> bleu
+\newcommand{\secI}{%
+	\titleformat{\section}{\Large\bfseries}{}{0em}{}%
+	[\vspace{2pt}{\color{bleu}\titlerule[1.5pt]}]%
+}
+% Section II -> rouge
+\newcommand{\secII}{%
+	\titleformat{\section}{\Large\bfseries}{}{0em}{}%
+	[\vspace{2pt}{\color{rouge}\titlerule[1.5pt]}]%
+}
+% Section III -> vert
+\newcommand{\secIII}{%
+	\titleformat{\section}{\Large\bfseries}{}{0em}{}%
+	[\vspace{2pt}{\color{vert}\titlerule[1.5pt]}]%
+}
+
+\pagestyle{empty}
+
+\begin{document}
+	
+	%--- EN-TETE ---
+	\begin{center}
+		\begin{tabular}{>{\centering\arraybackslash}m{2.5cm}
+				>{\centering\arraybackslash}m{9.5cm}
+				>{\centering\arraybackslash}m{2.5cm}}
+			\includegraphics[width=2.2cm]{unstim}
+			&
+			\begin{minipage}{\linewidth}
+				\centering
+				\begin{tikzpicture}
+					\fill[vert]  (0,0)     rectangle (1.4cm,0.18cm);
+					\fill[jaune] (1.4cm,0) rectangle (2.8cm,0.18cm);
+					\fill[rouge] (2.8cm,0) rectangle (4.2cm,0.18cm);
+				\end{tikzpicture}\\[4pt]
+				{\small\bfseries REPUBLIQUE DU BENIN}\\[2pt]
+				{\small\bfseries MINISTERE DE L'ENSEIGNEMENT SUPERIEUR ET DE LA}\\
+				{\small\bfseries RECHERCHE SCIENTIFIQUE}\\[2pt]
+				{\small\bfseries UNIVERSITE NATIONALE DES SCIENCES, TECHNOLOGIES,}\\
+				{\small\bfseries INGENIERIE ET MATHEMATIQUES}\\[3pt]
+				{\normalsize\bfseries ECOLE NORMALE SUPERIEURE DE NATITINGOU}
+			\end{minipage}
+			&
+			\includegraphics[width=2.2cm]{ens}
+		\end{tabular}
+	\end{center}
+	
+	\vspace{0.2cm}
+	\noindent\rule{\linewidth}{3pt}
+	\vspace{0.4cm}
+	
+	\secI
+	\section{I.\quad MATH\'EMATIQUES \normalfont\large(7 pts)}
+	
+	\medskip
+	Soit $f$ une fonction continue périodique. On considère ses coefficients:
+	\[
+	c_n(f) = \frac{1}{2\pi} \int_0^{2\pi} f(t)\,e^{-int}\,dt
+	\]
+	
+	\textbf{1.} Prouver que
+	$\sum_{n=-\infty}^{+\infty} |c_n(f)|^2
+	= \dfrac{1}{2\pi}\int_0^{2\pi}|f(t)|^2\,dt$.
+	
+	\vspace{0.7cm}
+	
+	%--- SECTION II : ligne ROUGE ---
+	\secII
+	\section{II.\quad PHYSIQUE \normalfont\large(7 pts)}
+	
+	\medskip
+	D\'emontrer l'invariant de la pseudo-norme du quadrivecteur impulsion~:
+	\[
+	\left(\frac{E}{c}\right)^{\!2} - \vec{p}^{\,2} = m^2c^2
+	\]
+	
+	
+	\vspace{0.7cm}
+	
+	%--- SECTION III : ligne VERTE ---
+	\secIII
+	\section{III.\quad CHIMIE \normalfont\large(6 pts)}
+	
+	\medskip
+	Calculer l'enthalpie libre de r\'eaction $\Delta_r G$ en fonction
+	du quotient de r\'eaction $Q$~:
+	\[
+	\Delta_r G = \Delta_r G^\circ + RT\ln(Q)
+	\]
+	\noindent
+	\colorbox{yellow}{
+		\parbox{\textwidth}{
+			En Afrique subsaharienne, la transformation digitale en santé se déploie dans un contexte singulier. Les systèmes de santé y sont caractérisés par une insuffisance chronique de ressources financières, humaines et matérielles (Nabyonga-Orem \& Tashobya, 2016). Les infrastructures numériques, bien que croissantes avec l’essor de la téléphonie mobile et d’Internet, restent inégales et parfois précaires. Les coupures d’électricité fréquentes, l’instabilité des réseaux et la faible capacité technique du personnel constituent des contraintes majeures.
+		}
+	}
+\end{document}
